@@ -1,1 +1,1 @@
-Welcome to the basic_social_media wiki!
+Welcome to the wiki for our project!
