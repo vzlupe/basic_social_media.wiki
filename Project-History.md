@@ -7,10 +7,12 @@
 * Timeline finalized
 * Proposal begun
 * Cloud 9 Ruby on Rails workspace created
-* GitHub repo created
+* GitHub repo created  
+
 ### March 5
 * PostgreSQL installed in workspace
-* Proposal rough draft submitted
+* Proposal rough draft submitted  
+
 ### March 6
 * Proposal finalized and submitted
 * Wiki created
