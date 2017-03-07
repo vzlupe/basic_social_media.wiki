@@ -1,4 +1,3 @@
-# Project History
 ## Week 1: March 4 - 10
 ### March 4
 * Initial group work meeting
